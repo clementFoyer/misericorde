@@ -11,7 +11,7 @@
 - Runs silently in the background without requiring manual intervention.
 - No root (`sudo`) privileges required for installation or setup.
 
-## 🔧 How It Works
+## 🔧 How it works
 
 Miséricorde takes care of the tedious update process:
 1. **Checks for Updates**: The script automatically checks the latest available version of Discord.
