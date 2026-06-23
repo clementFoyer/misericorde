@@ -29,6 +29,13 @@ if ! pidof systemd >/dev/null; then
     exit 1
 fi
 
+# Check if Zenity is available
+if ! command -v zenity >/dev/null 2>&1; then
+    echo "Zenity is not installed. Please install Zenity as it is used in the update script."
+    echo "You can install Zenity with \`apt-get install zenity\`."
+    exit 1
+fi
+
 # Detect environment variables (for Zenity, etc.)
 DISPLAY_VAR=$(echo "$DISPLAY")
 XAUTHORITY_VAR=$(echo "$XAUTHORITY")
